@@ -1,6 +1,597 @@
 {
   "schema": 1,
-  "updatedAt": null,
-  "months": [],
-  "source": "OpenAQ"
+  "updatedAt": "2026-12-30T17:03:49.266Z",
+  "months": [
+    {
+      "m": "Jan",
+      "y": 2026,
+      "v": 45.2,
+      "n": 10,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 16
+        },
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 3409385,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 3409388,
+          "provider": "CPCB",
+          "reportedDays": 21
+        },
+        {
+          "id": 3409393,
+          "provider": "CPCB",
+          "reportedDays": 22
+        }
+      ]
+    },
+    {
+      "m": "Feb",
+      "y": 2026,
+      "v": 39.9,
+      "n": 10,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 24
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 27
+        },
+        {
+          "id": 3409385,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 3409388,
+          "provider": "CPCB",
+          "reportedDays": 20
+        },
+        {
+          "id": 3409393,
+          "provider": "CPCB",
+          "reportedDays": 25
+        }
+      ]
+    },
+    {
+      "m": "Mar",
+      "y": 2026,
+      "v": 49.7,
+      "n": 9,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 23
+        },
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 3409385,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 3409393,
+          "provider": "CPCB",
+          "reportedDays": 26
+        }
+      ]
+    },
+    {
+      "m": "Apr",
+      "y": 2026,
+      "v": 36.6,
+      "n": 10,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 26
+        },
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 27
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 26
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 25
+        },
+        {
+          "id": 3409385,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 3409388,
+          "provider": "CPCB",
+          "reportedDays": 18
+        },
+        {
+          "id": 3409393,
+          "provider": "CPCB",
+          "reportedDays": 24
+        }
+      ]
+    },
+    {
+      "m": "May",
+      "y": 2026,
+      "v": 24.6,
+      "n": 9,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 26
+        },
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 18
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 24
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 27
+        },
+        {
+          "id": 3409385,
+          "provider": "CPCB",
+          "reportedDays": 18
+        },
+        {
+          "id": 3409393,
+          "provider": "CPCB",
+          "reportedDays": 25
+        }
+      ]
+    },
+    {
+      "m": "Jun",
+      "y": 2026,
+      "v": 18.4,
+      "n": 6,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 24
+        }
+      ]
+    },
+    {
+      "m": "Jul",
+      "y": 2026,
+      "v": 17,
+      "n": 6,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 27
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 27
+        }
+      ]
+    },
+    {
+      "m": "Aug",
+      "y": 2026,
+      "v": 18.1,
+      "n": 7,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 24
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 31
+        },
+        {
+          "id": 3409393,
+          "provider": "CPCB",
+          "reportedDays": 18
+        }
+      ]
+    },
+    {
+      "m": "Sep",
+      "y": 2026,
+      "v": 18.7,
+      "n": 7,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 23
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 3409393,
+          "provider": "CPCB",
+          "reportedDays": 17
+        }
+      ]
+    },
+    {
+      "m": "Oct",
+      "y": 2026,
+      "v": 31.5,
+      "n": 8,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 25
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 27
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 25
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 27
+        },
+        {
+          "id": 3409388,
+          "provider": "CPCB",
+          "reportedDays": 19
+        }
+      ]
+    },
+    {
+      "m": "Nov",
+      "y": 2026,
+      "v": 42.1,
+      "n": 7,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 5607,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 30
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 26
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 30
+        }
+      ]
+    },
+    {
+      "m": "Dec",
+      "y": 2026,
+      "v": 40.9,
+      "n": 7,
+      "archive": false,
+      "stations": [
+        {
+          "id": 5548,
+          "provider": "CPCB",
+          "reportedDays": 25
+        },
+        {
+          "id": 6973,
+          "provider": "CPCB",
+          "reportedDays": 27
+        },
+        {
+          "id": 6974,
+          "provider": "CPCB",
+          "reportedDays": 28
+        },
+        {
+          "id": 6975,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 6983,
+          "provider": "CPCB",
+          "reportedDays": 22
+        },
+        {
+          "id": 6984,
+          "provider": "CPCB",
+          "reportedDays": 29
+        },
+        {
+          "id": 3409393,
+          "provider": "CPCB",
+          "reportedDays": 29
+        }
+      ]
+    }
+  ],
+  "source": "OpenAQ",
+  "method": "Median across distinct reference-monitor monthly means. At least 15 reported days and at least 3 stations; current month may be partial.",
+  "area": "25km around Bengaluru (12.9716, 77.5946)"
 }
