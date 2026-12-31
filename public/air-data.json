@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T17:03:49.266Z",
+  "updatedAt": "2026-12-31T03:44:05.769Z",
   "months": [
     {
       "m": "Jan",
@@ -549,44 +549,44 @@
     {
       "m": "Dec",
       "y": 2026,
-      "v": 40.9,
+      "v": 39.8,
       "n": 7,
       "archive": false,
       "stations": [
         {
           "id": 5548,
           "provider": "CPCB",
-          "reportedDays": 25
+          "reportedDays": 26
         },
         {
           "id": 6973,
           "provider": "CPCB",
-          "reportedDays": 27
+          "reportedDays": 28
         },
         {
           "id": 6974,
           "provider": "CPCB",
-          "reportedDays": 28
+          "reportedDays": 29
         },
         {
           "id": 6975,
           "provider": "CPCB",
-          "reportedDays": 29
+          "reportedDays": 30
         },
         {
           "id": 6983,
           "provider": "CPCB",
-          "reportedDays": 22
+          "reportedDays": 23
         },
         {
           "id": 6984,
           "provider": "CPCB",
-          "reportedDays": 29
+          "reportedDays": 30
         },
         {
           "id": 3409393,
           "provider": "CPCB",
-          "reportedDays": 29
+          "reportedDays": 30
         }
       ]
     }
